@@ -2,12 +2,21 @@
 ## Monika's Library
 ##
 ## Piezas:
+##   0) header del submod
 ##   1) persistent propio       -> recuerda qué libros se han leído
 ##   2) registro de libros      -> equivalente a TYPE_NORMAL + addEvent de las historias
 ##   3) pantalla (screen)       -> la interfaz con la lista de libros
 ##   4) entrada del menú        -> el botón en Hey, Monika -> Literatura
 ##   5) labels                  -> menú, lectura y cada libro
 ## ---------------------------------------------------------------------
+
+init -990 python in mas_submod_utils:
+    Submod(
+        author="Inad",
+        name="Monikas Library",
+        description="Una biblioteca propia donde Monika lee libros desde una interfaz personalizada.",
+        version="1.0.0"
+    )
 
 
 ## 1) PERSISTENT PROPIO (prefijo único para no chocar con MAS ni otros submods)
@@ -75,6 +84,7 @@ init -10 python in mis_libros:
     LINEA_ARRIBA = (SEPARACION_LIBROS - LINEA_GROSOR) // 2
     LINEA_ABAJO = SEPARACION_LIBROS - LINEA_GROSOR - LINEA_ARRIBA
     MARGEN_SUPERIOR = 3            # distancia del primer libro al borde superior
+
 
 
 ## 3) PANTALLA (INTERFAZ)
@@ -207,10 +217,9 @@ label mis_libros_leer(libro_id):
 
 ## ---------------------------------------------------------------------
 ## LIBROS
-## Los libros ya NO van en este archivo: cada uno es un .rpym dentro de la
-## carpeta Libros/ y se anota en la lista "modules" de header.json
-## (por ejemplo "Libros/faro_olvidado" = Libros/faro_olvidado.rpym).
-## OJO: el framework de submods ignora los .rpy; solo carga .rpym/.rpymc.
+## Los libros ya NO van en este archivo: cada uno es un .rpy dentro de la
+## carpeta Libros/. Ren'Py carga solo todos los .rpy del submod, así que
+## basta con soltar un archivo nuevo allí; aquí no hay que editar nada.
 ## ---------------------------------------------------------------------
 
 ## REVISIÓN AL ARRANCAR (init 999: después de cargar todos los libros).

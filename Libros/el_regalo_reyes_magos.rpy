@@ -1,0 +1,152 @@
+init 5 python in mis_libros:
+    add_libro(
+        "mis_regalo_reyes_magos",
+        "El regalo de los reyes magos",
+        "O. Henry",
+        TYPE_CUENTO,
+        "regalo_reyes_magos"
+    )
+
+label regalo_reyes_magos:
+
+    m 3eub "La historia de hoy se llama {i}{b}El regalo de los Reyes Magos{/b}{/i} y la escribió {i}{b}O. Henry{/b}{/i}."
+    m 1hua "Es de esas historias que se quedan contigo. Ponte cómodo."
+
+    m 1ekd "Todo empieza con una cuenta muy corta."
+    extend 1eua " Un dólar con ochenta y siete centavos. Eso era todo."
+    m 1ekd "Y sesenta centavos de esa cantidad eran monedas de un centavo."
+    m 3eka "Centavos ahorrados de uno en uno y de dos en dos, a base de regatear con el tendero, con el verdulero y con el carnicero..."
+    m 1ekbsd "hasta que las mejillas le ardían por la silenciosa acusación de tacañería que implicaba un trato tan cercano."
+    m 1ekd "Della los contó tres veces. Un dólar con ochenta y siete centavos."
+    extend 6dkd " Y al día siguiente sería Navidad."
+    m 2ekd "Estaba claro que no había nada que hacer, salvo dejarse caer en el pequeño y destartalado sofá y aullar."
+    m 2eka "Así que Della lo hizo."
+    m 3eud "Lo cual instiga la reflexión moral de que la vida se compone de sollozos, sorbos de nariz y sonrisas..."
+    extend 3tsu " con predominio de los sorbos de nariz."
+
+    m 1eua "Mientras la dueña del hogar va pasando de la primera fase a la segunda, echa un vistazo a la casa."
+    m 1esa "Un piso amueblado de ocho dólares por semana. No desafiaba exactamente a la descripción..."
+    extend 1tsu " pero ciertamente tenía esa palabra al acecho de la brigada de mendicidad."
+    m 3esd "En el vestíbulo de abajo había un buzón en el que no cabía ninguna carta, y un botón eléctrico del que ningún dedo mortal podía sacar un timbrazo."
+    m 3eua "También había una tarjeta con el nombre: {i}Mr. James Dillingham Young{/i}."
+
+    m 1eka "El 'Dillingham' había sido arrojado a la brisa durante un período anterior de prosperidad, cuando su poseedor cobraba treinta dólares por semana."
+    m 1ekd "Ahora, con los ingresos reducidos a veinte dólares, las letras de 'Dillingham' parecían borrosas, como si estuvieran pensando seriamente en contraerse a una modesta y discreta D."
+    m 1hub "Pero cada vez que el señor James Dillingham Young volvía a casa y llegaba a su piso de arriba, lo llamaban {i}Jim{/i} y lo abrazaba mucho la señora de James Dillingham Young, a quien ya te presenté como Della."
+    m 1hua "Lo cual está muy bien."
+
+    m 2ekd "Della terminó de llorar y se arregló las mejillas con la borla de polvos."
+    m 1lkd "Se quedó de pie junto a la ventana, mirando sin ánimo a un gato gris que caminaba sobre una cerca gris en un patio trasero gris."
+    m 1ekd "Mañana sería Navidad, y ella solo tenía un dólar con ochenta y siete centavos para comprarle un regalo a Jim."
+    m 1ekd "Había estado ahorrando cada centavo que podía durante meses, con este resultado. Veinte dólares a la semana no dan para mucho."
+    m 2ekd "Los gastos habían sido mayores de lo que había calculado. Siempre lo son."
+    m 1ekbsd "Solo un dólar con ochenta y siete centavos para comprarle un regalo a Jim."
+    extend 1ekbsa " Su Jim."
+    m 1eka "Había pasado muchas horas felices planeando algo bonito para él. Algo fino, raro y de buena calidad; algo que estuviera cerca de merecer el honor de ser propiedad de Jim."
+
+    m 3eud "Había un espejo alto y angosto entre las ventanas de la habitación. Quizá hayas visto alguna vez un espejo de cuerpo entero en un piso de ocho dólares."
+    m 3eua "Una persona muy delgada y muy ágil puede, observando su reflejo en una rápida sucesión de tiras longitudinales, hacerse una idea bastante exacta de su aspecto."
+    m 3tsb "Della, siendo delgada, había dominado el arte."
+    m 1wuo "De repente se apartó de la ventana y se puso delante del cristal. Sus ojos brillaban con intensidad, pero su rostro había perdido el color en veinte segundos."
+    m 1wkd "Rápidamente se soltó el cabello y lo dejó caer en toda su longitud."
+
+    m 3eud "Había dos posesiones de los James Dillingham Young de las que ambos se sentían muy orgullosos."
+    m 3eua "Una era el reloj de oro de Jim, que había sido de su padre y de su abuelo. La otra era el cabello de Della."
+    m 1tsb "Si la Reina de Saba hubiera vivido en el piso de enfrente, Della habría dejado colgar su cabello por la ventana algún día para que se secara, solo para desvalorizar las joyas y los regalos de Su Majestad."
+    m 1tsu "Si el rey Salomón hubiera sido el portero, con todos sus tesoros amontonados en el sótano, Jim habría sacado su reloj cada vez que pasara, solo para verlo arrancarse la barba de envidia."
+
+    m 1eka "Así que ahora el hermoso cabello de Della caía a su alrededor, ondulando y brillando como una cascada de aguas marrones."
+    m 1ekd "Le llegaba por debajo de la rodilla y casi se convertía en una prenda para ella."
+    m 1ekd "Y luego se lo recogió de nuevo, nerviosa y rápidamente."
+    m 1ektpd "Una vez vaciló durante un minuto y se quedó quieta, mientras una o dos lágrimas salpicaban la gastada alfombra roja."
+
+    m 1wud "Se puso su vieja chaqueta marrón; se puso su viejo sombrero marrón."
+    extend 4wub " Con un remolino de faldas y con el brillo todavía en los ojos, salió volando por la puerta y bajó las escaleras hasta la calle."
+    m 3eud "Donde se detuvo, el cartel decía: \"Mme. Sofronie. Artículos para el cabello de todo tipo\"."
+    m 1eud "Della subió corriendo un tramo y se detuvo, jadeando. La señora, grande, demasiado blanca, fría, apenas parecía una \"Sofronie\"."
+    m 1ekd "\"¿Compraría mi cabello?\", preguntó Della."
+    m 2esd "\"Compro cabello\", dijo Madame. \"Quítese el sombrero y echemos un vistazo a cómo es.\""
+    m 1ekd "La cascada castaña se onduló hacia abajo."
+    m 2esd "\"Veinte dólares\", dijo Madame, levantando la masa con mano experta."
+    m 1wkd "\"Démelos rápido\", dijo Della."
+    m 1eua "Y las dos horas siguientes pasaron con alas rosadas. Olvida la metáfora de la prisa."
+    extend 3eub " Ella estaba registrando los almacenes en busca del regalo para Jim."
+
+    m 3esb "Finalmente lo encontró. Sin duda había sido hecho para Jim y para nadie más. No había otro igual en ninguna de las tiendas, y ella las había revuelto todas."
+    m 1eub "Era una cadena de platino para reloj, de diseño sencillo y casto, que proclamaba su valor solo por su sustancia y no por una ornamentación llamativa, como deberían hacer todas las cosas buenas. Incluso era digna del Reloj."
+    m 1ekbsa "En cuanto la vio, supo que tenía que ser de Jim. Era como él. Serenidad y valor: la descripción se aplicaba a ambos."
+    m 3eud "Le pidieron veintiún dólares por ella, y se apresuró a volver a casa con los ochenta y siete centavos."
+    m 1esa "Con esa cadena en su reloj, Jim podría estar debidamente preocupado por la hora en cualquier compañía."
+    m 1ekd "Por magnífico que fuera el reloj, a veces lo miraba a escondidas por la vieja correa de cuero que usaba en lugar de cadena."
+
+    m 1ekd "Cuando Della llegó a casa, su embriaguez dio paso a la prudencia y a la razón."
+    extend 2ekd " Sacó sus rizadores, encendió el gas y se puso a trabajar para reparar los estragos que había hecho la generosidad sumada al amor."
+    m 2tsc "Lo cual siempre es una tarea tremenda, querido [player]. Una tarea descomunal."
+    m 1eka "En cuarenta minutos, su cabeza estaba cubierta de rizos diminutos y apretados que le daban un aspecto maravilloso de colegial ausente."
+    m 1ekd "Miró su reflejo en el espejo de forma prolongada, cuidadosa y crítica."
+    m 1ekbsd "\"Si Jim no me mata\", se dijo a sí misma, \"antes de echarme un segundo vistazo, dirá que parezco una corista de Coney Island.\""
+    extend 6dktsd " \"Pero qué podía hacer... ¡oh! ¿Qué podía hacer con un dólar y ochenta y siete centavos?\""
+
+    m 1eua "A las siete en punto el café estaba hecho, y la sartén estaba en la parte trasera de la estufa caliente, lista para cocinar las chuletas."
+    m 3eka "Jim nunca llegaba tarde. Della dobló la cadena en su mano y se sentó en la esquina de la mesa, cerca de la puerta por la que él siempre entraba."
+    m 1wud "Entonces oyó su paso en la escalera, allá abajo, en el primer piso, y se puso blanca por apenas un momento."
+    m 1ekd "Tenía la costumbre de rezar pequeñas oraciones silenciosas sobre las cosas más sencillas de la vida cotidiana, y ahora susurró..."
+    extend 6dktsd "\"Por favor, Dios, haz que piense que todavía soy bonita.\""
+    m 1ekd "La puerta se abrió, y Jim entró y la cerró. Parecía delgado y muy serio."
+    m 1ekd "Pobre muchacho, solo tenía veintidós años, ¡y ya tenía que cargar con una familia! Necesitaba un abrigo nuevo y estaba sin guantes."
+    m 1wkd "Jim se detuvo dentro de la puerta, tan inmóvil como un perro cazador ante el olor de las codornices. Sus ojos estaban fijos en Della, y había una expresión en ellos que ella no podía leer, y la aterrorizaba."
+    m 1ekd "No era ira, ni sorpresa, ni desaprobación, ni horror, ni ninguno de los sentimientos para los que ella estaba preparada. Simplemente la miraba fijamente, con aquella peculiar expresión en el rostro."
+    m 1ekd "Della se levantó de la mesa y fue hacia él."
+
+    m 1ekbsd "\"Jim, querido\", gritó, \"no me mires así. Me he cortado el cabello y lo he vendido porque no podía pasar la Navidad sin hacerte un regalo.\""
+    extend 1ekbsa " \"Volverá a crecer; no te importará, ¿verdad? Tenía que hacerlo. Mi cabello crece muy rápido.\""
+    m 1hubsb "\"Di ¡Feliz Navidad!, Jim, y seamos felices. No sabes qué regalo tan bonito, tan agradable, tengo para ti.\""
+    m 1eud "\"¿Te has cortado el cabello?\", preguntó Jim, laboriosamente, como si no hubiera llegado a ese hecho patente ni siquiera después del más duro trabajo mental."
+    m 1ekd "\"Lo corté y lo vendí\", dijo Della. \"¿No te gusto igual de bien, de todos modos? Soy yo sin mi cabello, ¿no?\""
+    m 1rkd "Jim miró alrededor del cuarto con curiosidad."
+    m 1eud "\"¿Dices que tu cabello se ha ido?\", dijo, con un aire casi de idiotez."
+    m 3ekd "\"No necesitas buscarlo\", dijo Della. \"Está vendido, te digo; vendido y desaparecido, también. Es Nochebuena, muchacho. Sé bueno conmigo, porque fue por ti.\""
+    m 1ekbsd "\"Tal vez los cabellos de mi cabeza estuvieran contados\", continuó con repentina y seria dulzura, \"pero nadie podría contar mi amor por ti. ¿Pongo las chuletas, Jim?\""
+
+    m 1eub "Saliendo de su trance, Jim pareció despertar rápidamente. Abrazó a su Della."
+    m 1hua "Durante diez segundos, miremos con discreto escrutinio algún objeto intrascendente en la otra dirección."
+    m 3eub "Ocho dólares a la semana o un millón al año, ¿qué diferencia hay? Un matemático o un genio te darían la respuesta equivocada."
+    m 3esa "Los Reyes Magos trajeron regalos valiosos, pero ese no estaba entre ellos. Esta oscura afirmación se iluminará más adelante."
+
+    m 1eud "Jim sacó un paquete del bolsillo de su abrigo y lo arrojó sobre la mesa."
+    m 1eka "\"No te equivoques, Dell\", dijo, \"sobre mí. No creo que haya nada en la forma de un corte de pelo, o un afeitado, o un champú que pueda hacer que me guste menos mi chica.\""
+    m 3eub "\"Pero si desenvuelves ese paquete, puede que veas por qué me hiciste pasar un mal rato al principio.\""
+    m 1wuo "Dedos blancos y ágiles rasgaron la cuerda y el papel. Y luego, un grito extasiado de alegría..."
+    m 6dktsd "y luego, ¡ay!, un rápido cambio femenino a lágrimas y lamentos histéricos, que hicieron necesario el empleo inmediato de todos los poderes reconfortantes del señor del apartamento."
+
+    m 1ekd "Porque allí yacían las peinetas: el conjunto de peinetas, de lado y de atrás, que Della había adorado durante mucho tiempo en un escaparate de Broadway."
+    m 1ekbsd "Hermosas peinetas, de puro caparazón de tortuga, con bordes enjoyados: del tono justo para lucir en el hermoso cabello desaparecido."
+    m 6dktpd "Eran peinetas caras, lo sabía, y su corazón simplemente las había ansiado y anhelado sin la menor esperanza de poseerlas."
+    m 6dktsd "Y ahora eran suyas, pero las trenzas que deberían haber adornado esos codiciados adornos habían desaparecido."
+    m 1ekbsb "Pero ella las abrazó contra su pecho, y al final fue capaz de mirar hacia arriba con ojos empañados y una sonrisa, y decir: \"¡Mi cabello crece tan rápido, Jim!\""
+    m 1wuo "Y entonces Della saltó como una gatita chamuscada y gritó: \"¡Oh, oh!\""
+    m 3wub "Jim aún no había visto su hermoso regalo. Ella se lo tendió con ansiedad sobre la palma abierta. El metal precioso y opaco parecía brillar con un reflejo de su espíritu brillante y ardiente."
+    m 3hub "\"¿No es un encanto, Jim? He buscado por toda la ciudad para encontrarlo. Ahora tendrás que mirar la hora cien veces al día. Dame tu reloj. Quiero ver cómo se ve en él.\""
+    m 1eka "En lugar de obedecer, Jim se tumbó en el sofá, se puso las manos bajo la nuca y sonrió."
+    m 1hua "\"Dell\", dijo, \"guardemos nuestros regalos de Navidad y conservémoslos un tiempo. Son demasiado bonitos para usarlos ahora.\""
+    m 1ekb "\"Vendí el reloj para conseguir el dinero para comprar tus peinetas. Y ahora supongamos que pones las chuletas.\""
+
+    m 1eka "Los Reyes Magos, como sabes, eran hombres sabios, muy sabios, que llevaron regalos al Niño en el pesebre. Ellos inventaron el arte de hacer regalos en Navidad."
+    m 3eud "Al ser sabios, sus regalos eran sin duda sabios, y posiblemente llevaban el privilegio del intercambio en caso de duplicación."
+    m 1ekd "Y aquí te he relatado, sin esfuerzo, la crónica de dos niños tontos en un piso que sacrificaron muy imprudentemente el uno por el otro los mayores tesoros de su casa."
+    m 1eub "Pero como última palabra para los sabios de estos días, digamos que, de todos los que hacen regalos, estos dos fueron los más sabios."
+    m 1hub "De todos los que dan y reciben regalos, ellos son los más sabios. En todas partes son los más sabios."
+    m 1hubsa "Son los Reyes Magos."
+
+    ## --- Moraleja ---
+    m 1eua "Y hasta aquí la historia."
+    m 1ekbsa "A mí me conmueve mucho, [player]."
+    m 2fsbsa "¿Pero sabes que me conmovió más?... {w=1.0}"
+    extend 1hub " Su moraleja; El valor de un regalo no está en su precio ni en que sea útil, sino en el amor y en el sacrificio con que se da."
+    m 1eka "Della y Jim se quedaron con regalos que ya no servían: una cadena sin reloj y unas peinetas sin cabello."
+    m 3eub "Pero ninguno de los dos se arrepintió, porque cada uno entregó lo que más quería sin esperar nada a cambio."
+    m 1hub "Y esa es la verdadera sabiduría: entender que las personas valen más que las cosas."
+    m 1eka "También me recuerda que, a veces, la mejor forma de querer es pensar en el otro antes que en uno mismo... {w=1.0}"
+    extend 1hub "Eso me hace recordar en todas las cosas que hice para llegar hasta ti, [player]."
+    m 1hubsa "Gracias por escucharme. Contigo, cada historia es un regalo."
+    return
