@@ -2,12 +2,10 @@
 ## Monika's Library
 ##
 ## Piezas:
-##   0) header del submod
 ##   1) persistent propio       -> recuerda qué libros se han leído
 ##   2) registro de libros      -> equivalente a TYPE_NORMAL + addEvent de las historias
 ##   3) pantalla (screen)       -> la interfaz con la lista de libros
-##   4) entrada del menú        -> el botón en Hey, Monika -> Literatura
-##   5) labels                  -> menú, lectura y cada libro
+##   4) labels                  -> menú, lectura y cada libro
 ## ---------------------------------------------------------------------
 
 init -990 python in mas_submod_utils:
@@ -72,20 +70,18 @@ init -10 python in mis_libros:
         items.sort(key=lambda x: x[1].lower())
         return items
 
-    ## --- ESTILO DE LA INTERFAZ (cambia aquí colores y medidas) ---------
-    BORDE_COLOR = "#DEB887"        # madera clara (también el de las líneas)
-    BORDE_GROSOR = 4               # 2 px de partida + 2 px más ancho
-    FONDO_COLOR = "#3B2A1E"        # fondo del panel (marrón oscuro)
-    TEXTO_COLOR = "#F5E6CC"        # texto normal (crema)
-    TEXTO_HOVER = "#DEB887"        # texto al pasar el ratón
+    ## --- ESTILO DE LA INTERFAZ ---
+    BORDE_COLOR = "#DEB887"
+    BORDE_GROSOR = 4
+    FONDO_COLOR = "#3B2A1E"
+    TEXTO_COLOR = "#F5E6CC"
+    TEXTO_HOVER = "#DEB887"
 
     SEPARACION_LIBROS = 5          # distancia total entre un libro y el siguiente
     LINEA_GROSOR = 1               # grosor de la línea separadora
     LINEA_ARRIBA = (SEPARACION_LIBROS - LINEA_GROSOR) // 2
     LINEA_ABAJO = SEPARACION_LIBROS - LINEA_GROSOR - LINEA_ARRIBA
     MARGEN_SUPERIOR = 3            # distancia del primer libro al borde superior
-
-
 
 ## 3) PANTALLA (INTERFAZ)
 ##    Devuelve el id del libro elegido, o False si se pulsa "Volver".
@@ -94,7 +90,7 @@ screen mis_libros_ui(libros):
     modal True
     zorder 200
 
-    ## Marco exterior = el borde de color madera clara
+    ## Marco exterior
     frame:
         xalign 0.5
         yalign 0.5
@@ -128,13 +124,13 @@ screen mis_libros_ui(libros):
                             xfill True
                             spacing 0
 
-                            ## El primer libro queda a 3 px del borde superior
+                            ## Hubicación del primer libro: margen superior
                             null height mis_libros.MARGEN_SUPERIOR
 
                             for idx in range(len(libros)):
                                 $ libro_id, titulo, autor, leido = libros[idx]
 
-                                ## Entre libros: 5 px en total, con la línea en medio
+                                ## Hubicación de los libros: línea separadora arriba y abajo, excepto el primero
                                 if idx > 0:
                                     null height mis_libros.LINEA_ARRIBA
                                     frame:
@@ -163,11 +159,6 @@ screen mis_libros_ui(libros):
                     text_hover_color mis_libros.TEXTO_HOVER
                     action Return(False)
 
-
-## 4) ENTRADA EN EL MENÚ: Hey, Monika -> Literatura -> ¿Puedes leerme un libro?
-##    IMPORTANTE: el valor de category debe ser EXACTAMENTE el mismo que usa
-##    la entrada de las historias. Búscalo en script-stories.rpy de MAS
-##    (aquí se asume "literature") y copia el suyo.
 init 5 python:
     addEvent(
         Event(
@@ -181,7 +172,7 @@ init 5 python:
     )
 
 
-## 5) LABELS
+## 4) LABELS
 label mis_libros_entrada:
     m 1eua "¡Claro, [player]! Mira qué libros tengo en mi biblioteca."
     call mis_libros_menu
@@ -213,14 +204,6 @@ label mis_libros_leer(libro_id):
         m 1ekc "Vaya, no encuentro ese libro en la estantería... algo salió mal."
 
     return
-
-
-## ---------------------------------------------------------------------
-## LIBROS
-## Los libros ya NO van en este archivo: cada uno es un .rpy dentro de la
-## carpeta Libros/. Ren'Py carga solo todos los .rpy del submod, así que
-## basta con soltar un archivo nuevo allí; aquí no hay que editar nada.
-## ---------------------------------------------------------------------
 
 ## REVISIÓN AL ARRANCAR (init 999: después de cargar todos los libros).
 ## Quita del catálogo los libros cuyo label no existe, para que nunca

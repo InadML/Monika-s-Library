@@ -85,7 +85,7 @@ label regalo_reyes_magos:
     m 1eka "En cuarenta minutos, su cabeza estaba cubierta de rizos diminutos y apretados que le daban un aspecto maravilloso de colegial ausente."
     m 1ekd "Miró su reflejo en el espejo de forma prolongada, cuidadosa y crítica."
     m 1ekbsd "\"Si Jim no me mata\", se dijo a sí misma, \"antes de echarme un segundo vistazo, dirá que parezco una corista de Coney Island.\""
-    extend 6dktsd " \"Pero qué podía hacer... ¡oh! ¿Qué podía hacer con un dólar y ochenta y siete centavos?\""
+    extend 6dkd " \"Pero qué podía hacer... ¡oh! ¿Qué podía hacer con un dólar y ochenta y siete centavos?\""
 
     m 1eua "A las siete en punto el café estaba hecho, y la sartén estaba en la parte trasera de la estufa caliente, lista para cocinar las chuletas."
     m 3eka "Jim nunca llegaba tarde. Della dobló la cadena en su mano y se sentó en la esquina de la mesa, cerca de la puerta por la que él siempre entraba."
