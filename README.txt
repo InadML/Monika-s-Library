@@ -44,5 +44,5 @@ afiliado a Team Salvato ni al equipo de Monika After Story. Doki Doki
 Literature Club!, Monika y sus personajes pertenecen a Team Salvato.
 
 ====================================================================
-Link al repositorio:
+Link al repositorio: https://github.com/InadML/Monika-s-Library.git
 ====================================================================
