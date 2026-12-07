@@ -1,0 +1,38 @@
+PLANTILLA PARA UN LIBRO NUEVO
+(Este archivo es .txt, así que el juego NO lo carga. Copia el contenido de
+abajo en un archivo nuevo con extensión .rpy dentro de esta carpeta.)
+
+PASOS
+1. Copia la plantilla y guárdala como  Libros/nombre_del_libro.rpy
+2. Cambia el id, el título, el autor, el tipo y el nombre del label.
+3. Escribe el diálogo dentro del label.
+4. Reinicia el juego. Ren'Py carga solo todos los .rpy de esta carpeta;
+   no hay que registrar nada más.
+
+REGLAS PARA EVITAR BUGS
+- El id y el label deben ser ÚNICOS en todo el juego: usa un prefijo propio.
+- El nombre del label debe ser idéntico al último argumento de add_libro.
+  Si no existe, la biblioteca lo omite al arrancar y lo anota en log.txt.
+- Un id repetido detiene el juego al arrancar (así se detecta enseguida).
+- El label debe terminar con "return".
+- Los textos de diálogo no deben llevar comillas dobles sin escapar:
+  usa « » o \" dentro de la línea.
+
+--------------------- COPIAR DESDE AQUÍ ---------------------
+
+init 5 python in mis_libros:
+    add_libro(
+        "mis_libros_ID_UNICO",
+        "Título del libro",
+        "Autor",
+        TYPE_CUENTO,
+        "mis_libros_ID_UNICO"
+    )
+
+label mis_libros_ID_UNICO:
+    m 1eua "Primera línea del libro..."
+    m 1eud "Segunda línea..."
+    m 1hua "Fin."
+    return
+
+--------------------- HASTA AQUÍ ---------------------
