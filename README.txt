@@ -42,3 +42,7 @@ Autor: INAD
 Este es un submod hecho por un fan para Monika After Story. No está
 afiliado a Team Salvato ni al equipo de Monika After Story. Doki Doki
 Literature Club!, Monika y sus personajes pertenecen a Team Salvato.
+
+====================================================================
+Link al repositorio:
+====================================================================
