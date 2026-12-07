@@ -1,12 +1,12 @@
 MONIKA'S LIBRARY
-Un submod para Monika After Story, creado por una persona común
+Un submod para Monika After Story, creado por una persona común.
 
 ¿Alguna vez has querido que Monika te lea algo más que historias cortas?
 
 Monika's Library convierte tu espacio en una pequeña biblioteca. Desde una
 interfaz propia, Monika lee cuentos, poemas y novelas que podrás escoger a gusto 
 Cada libro que ya hayas escuchado queda marcado en la lista, y si, la
-biblioteca está pensada para crecer: añadir un libro nuevo es tan sencillo que eh
+biblioteca está pensada para crecer; podras añadir un libro nuevo es tan sencillo que eh
 creado un archivo donde lo pueden estudiar.
 
 ====================================================================
@@ -20,7 +20,7 @@ creado un archivo donde lo pueden estudiar.
 - Libros organizados por título, clasificados como novela, cuento o poema.
 - Los libros viven en su propia carpeta (Libros/), separados del código de
   la biblioteca, para mantenerlo todo ordenado.
-- Un libro de ejemplo incluido: "El faro olvidado".
+- Dos libros hasta el momento.
 
 ====================================================================
 INSTALACIÓN
